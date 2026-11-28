@@ -8,6 +8,9 @@ This guide covers basic interactions, the System Core settings window, terminal 
 
 ## 1. Basic Controls & Menus
 
+> ✨ **Smart Click-Through (Default Behavior):**  
+> Even in normal mode, TokoToko automatically passes clicks through **transparent areas around the mascot** to the windows behind it. Only the visible character pixels intercept mouse clicks and drags, so transparent margins never block buttons or text underneath.
+
 | Action | Behavior |
 | :--- | :--- |
 | **Left-Click** | The mascot performs a joyful jump (`jumping`) |
@@ -15,8 +18,8 @@ This guide covers basic interactions, the System Core settings window, terminal 
 | **Right-Click** | Opens the context menu |
 | **Menu Bar / System Tray** | Access all controls (Focus Mode toggle, System Core, Quit) from the tray icon |
 
-### 🛡️ Focus Mode (Click-Through) & How to Exit
-When you want to focus on coding or browsing without the mascot intercepting mouse clicks, enable **Focus Mode** from the right-click menu or system tray icon. The mascot turns semi-transparent, allowing all mouse clicks and drags to pass directly through to the windows behind it.
+### 🛡️ Focus Mode (Full Click-Through) & How to Exit
+When you want to interact with UI elements directly behind the character itself, enable **Focus Mode** from the right-click menu or system tray icon. The mascot turns semi-transparent, allowing all mouse clicks and drags—including directly over the character—to pass through to the windows behind it.
 
 > ⚠️ **How to Disable Focus Mode:**  
 > While Focus Mode is active, all mouse clicks (including right-clicks) pass straight through the mascot window.  
