@@ -30,7 +30,11 @@
 </p>
 
 
-![TokoToko](assets/TokoToko_Bit_Garden_Edition_1920x1072.png)
+<p align="center">
+  🐾 <a href="docs/CHARACTERS.ja.md"><b>キャラクター一覧・配信状況はこちら（住人図鑑）</b></a>
+</p>
+
+![TokoToko](assets/TokoToko_Toko_Mellow_Nano_1920x1080.png)
 
 </div>
 
@@ -51,6 +55,23 @@
 最初の住人「Toko」をはじめとするキャラクターたちが、あなたの作業の邪魔をすることなく、タイピングやターミナルのビルド、AIアシスタントの思考にそっと寄り添います。
 
 作業や思考の邪魔をしないよう、**「完全静音（音声なし）」** かつ **「画面端を水平に歩くだけの控えめな設計」** を採用しており、Web会議中や深夜の開発、音楽鑑賞中でも安心して常駐させられます。
+
+---
+
+## 👥 ビット・ガーデンの住人たち
+
+<p align="center">
+  <a href="docs/CHARACTERS.ja.md#tokoトコ"><img src="assets/characters/toko_icon.png" width="96" alt="Toko"></a>
+  &nbsp;
+  <a href="docs/CHARACTERS.ja.md#mellowメロウ"><img src="assets/characters/mellow_icon.png" width="96" alt="Mellow"></a>
+  &nbsp;
+  <a href="docs/CHARACTERS.ja.md"><img src="assets/characters/nano_icon.png" width="96" alt="Nano"></a>
+  &nbsp;
+  <a href="docs/CHARACTERS.ja.md#ずんだもん"><img src="assets/characters/zundamon_icon.png" width="96" alt="ずんだもん"></a>
+</p>
+
+標準搭載の「Toko」に加えて、BOOTH で配信中・配信予定のキャラクターをキャラクタースロットに登録して一緒に過ごせます。  
+👉 **[住人図鑑（キャラクター一覧・配信状況・入手方法）](docs/CHARACTERS.ja.md)**
 
 ---
 

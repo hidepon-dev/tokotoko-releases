@@ -29,7 +29,11 @@ An ultra-lightweight, autonomous desktop mascot that keeps you company and syncs
   </a>
 </p>
 
-![TokoToko](assets/TokoToko_Bit_Garden_Edition_1920x1072.png)
+<p align="center">
+  🐾 <a href="docs/CHARACTERS.md"><b>Character Roster &amp; Availability (Character Gallery)</b></a>
+</p>
+
+![TokoToko](assets/TokoToko_Toko_Mellow_Nano_1920x1080.png)
 
 </div>
 
@@ -50,6 +54,23 @@ An ultra-lightweight, autonomous desktop mascot that keeps you company and syncs
 Led by its first resident, **Toko**, these companions quietly stay by your side—celebrating successful terminal builds, pondering alongside AI assistants, and never getting in the way of your focused workflow.
 
 Designed with a **"non-intrusive, silent companion"** philosophy, TokoToko produces **no sound effects or voice output** and **walks horizontally along your screen edges** without jumping around or obstructing your windows. It is completely safe to keep running during online meetings, late-night coding sessions, or while listening to music.
+
+---
+
+## 👥 Residents of Bit Garden
+
+<p align="center">
+  <a href="docs/CHARACTERS.md#toko"><img src="assets/characters/toko_icon.png" width="96" alt="Toko"></a>
+  &nbsp;
+  <a href="docs/CHARACTERS.md#mellow"><img src="assets/characters/mellow_icon.png" width="96" alt="Mellow"></a>
+  &nbsp;
+  <a href="docs/CHARACTERS.md"><img src="assets/characters/nano_icon.png" width="96" alt="Nano"></a>
+  &nbsp;
+  <a href="docs/CHARACTERS.md#zundamon"><img src="assets/characters/zundamon_icon.png" width="96" alt="Zundamon"></a>
+</p>
+
+In addition to the built-in "Toko", you can add characters available or coming soon on BOOTH to your Character Slots and spend your day together.  
+👉 **[Character Gallery (roster, availability & how to get them)](docs/CHARACTERS.md)**
 
 ---
 
