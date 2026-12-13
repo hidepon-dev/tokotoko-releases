@@ -31,7 +31,7 @@
 
 
 <p align="center">
-  🐾 <a href="docs/CHARACTERS.ja.md"><b>キャラクター一覧・配信状況はこちら（住人図鑑）</b></a>
+  🐾 <a href="docs/CHARACTERS.ja.md"><b>キャラクター一覧・配信状況はこちら（住人図鑑）</b></a> <sub>（最終更新: 2026-12-13）</sub>
 </p>
 
 ![TokoToko](assets/TokoToko_Toko_Mellow_Nano_1920x1080.png)

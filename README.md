@@ -30,7 +30,7 @@ An ultra-lightweight, autonomous desktop mascot that keeps you company and syncs
 </p>
 
 <p align="center">
-  🐾 <a href="docs/CHARACTERS.md"><b>Character Roster &amp; Availability (Character Gallery)</b></a>
+  🐾 <a href="docs/CHARACTERS.md"><b>Character Roster &amp; Availability (Character Gallery)</b></a> <sub>(Last updated: 2026-12-13)</sub>
 </p>
 
 ![TokoToko](assets/TokoToko_Toko_Mellow_Nano_1920x1080.png)
