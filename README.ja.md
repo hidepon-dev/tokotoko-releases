@@ -7,8 +7,12 @@
 
 [English](README.md) | **日本語**
 
-<!-- X Link -->
+<!-- SNS Links -->
 <p align="center">
+  <a href="https://www.instagram.com/tokotoko.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/%20-@tokotoko.app-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=000000" alt="Instagram (@tokotoko.app)"/>
+  </a>
+  &nbsp;&nbsp;
   <a href="https://x.com/hidepon_dev" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/%20-@hidepon__dev-1DA1F2?style=for-the-badge&logo=x&logoColor=white&labelColor=000000" alt="X (@hidepon_dev)"/>
   </a>
