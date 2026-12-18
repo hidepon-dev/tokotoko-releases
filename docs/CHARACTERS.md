@@ -3,7 +3,7 @@
 **English** | [日本語 (Japanese)](CHARACTERS.ja.md)
 
 Meet the residents who travel from "Bit Garden" — the cyber garden hidden between the pixels — straight to your desktop.  
-This page lists **currently available characters and upcoming confirmed releases** (Last updated: 2026-12-13).
+This page lists **currently available characters and upcoming confirmed releases** (Last updated: 2026-12-18).
 
 ---
 
@@ -13,8 +13,8 @@ This page lists **currently available characters and upcoming confirmed releases
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | <img src="../assets/characters/toko_icon.png" width="64" alt="Toko"> | [**Toko**](#toko) | Built-in | Navigator | ✅ Available (Bundled) | Built into the TokoToko app |
 | <img src="../assets/characters/mellow_icon.png" width="64" alt="Mellow"> | [**Mellow**](#mellow) | Original | Dreamer | ✅ Available (Free / Tip Optional) | [BOOTH](https://hidepon-dev.booth.pm/items/9214303) |
+| <img src="../assets/characters/nano_icon.png" width="64" alt="Nano"> | [**Nano**](#nano) | Original | Speedrunner | ✅ Available (Free / Tip Optional) | [BOOTH](https://hidepon-dev.booth.pm/items/9432629) |
 | <img src="../assets/characters/zundamon_icon.png" width="64" alt="Zundamon"> | [**Zundamon**](#zundamon) | Guest | Lost Traveler | ✅ Available (Free) | [BOOTH](https://hidepon-dev.booth.pm/items/9102771) |
-| <img src="../assets/characters/nano_icon.png" width="64" alt="Nano"> | **Nano** | Original | Speedrunner | 🗓️ Coming Mid-Dec 2026 | BOOTH (Planned) |
 | — | **Toko -Kimono-** | Limited | Navigator | 🗓️ 2027/01/01 - 01/16 (Limited) | BOOTH (Planned) |
 | — | **Ribbon** | Original | Taisho Roman / Kimono | 🗓️ Coming 2027/01/17 | BOOTH (Planned) |
 
@@ -51,6 +51,20 @@ A laid-back, soothing soul who loves the warmth of the cache. She is always wrap
 When you're working late into the night, she yawns softly beside you and reminds you not to push yourself too hard.
 
 > "The sunlight in the cache feels so warm... Don't push yourself, take a break, okay?"
+
+---
+
+## Nano
+
+![Nano](../assets/characters/nano_card.jpg)
+
+- **Role**: Speedrunner
+- **How to get**: 👉 **[Get it on BOOTH (Free / Tip Optional)](https://hidepon-dev.booth.pm/items/9432629)**
+
+Bit Garden's resident speedrunner who despises unnecessary overhead. She loves optimized code, lightning-fast builds, and snappy terminal one-liners.  
+Energetic and upbeat, Nano boosts the rhythm of your coding session in a flash.
+
+> "Zero waste, infinite speed! Come on, let's nail the next command in a flash!"
 
 ---
 

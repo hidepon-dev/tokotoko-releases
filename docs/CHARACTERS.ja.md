@@ -3,7 +3,7 @@
 [English](CHARACTERS.md) | **日本語**
 
 ピクセルの隙間に広がる電脳庭園「ビット・ガーデン」から、あなたのデスクトップへやってくる住人たちの紹介ページです。  
-このページには **配信中のキャラクターと、リリースが決定している住人たち** を掲載しています（最終更新: 2026-12-13）。
+このページには **配信中のキャラクターと、リリースが決定している住人たち** を掲載しています（最終更新: 2026-12-18）。
 
 ---
 
@@ -13,8 +13,8 @@
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | <img src="../assets/characters/toko_icon.png" width="64" alt="Toko"> | [**Toko（トコ）**](#tokoトコ) | 標準搭載 | Navigator | ✅ 配信中（本体収録） | TokoToko 本体に標準搭載 |
 | <img src="../assets/characters/mellow_icon.png" width="64" alt="Mellow"> | [**Mellow（メロウ）**](#mellowメロウ) | オリジナル | Dreamer | ✅ 配信中（無料・応援可） | [BOOTH](https://hidepon-dev.booth.pm/items/9214303) |
+| <img src="../assets/characters/nano_icon.png" width="64" alt="Nano"> | [**Nano（ナノ）**](#nanoナノ) | オリジナル | Speedrunner | ✅ 配信中（無料・応援可） | [BOOTH](https://hidepon-dev.booth.pm/items/9432629) |
 | <img src="../assets/characters/zundamon_icon.png" width="64" alt="ずんだもん"> | [**ずんだもん**](#ずんだもん) | ゲスト | Lost Traveler | ✅ 配信中（無料） | [BOOTH](https://hidepon-dev.booth.pm/items/9102771) |
-| <img src="../assets/characters/nano_icon.png" width="64" alt="Nano"> | **Nano（ナノ）** | オリジナル | Speedrunner | 🗓️ 2026/12 中旬 配信予定 | BOOTH（予定） |
 | — | **Toko -Kimono-** | 期間限定 | Navigator | 🗓️ 2027/01/01 - 01/16（期間限定） | BOOTH（予定） |
 | — | **Ribbon（リボン）** | オリジナル | Taisho Roman / Kimono | 🗓️ 2027/01/17 配信予定 | BOOTH（予定） |
 
@@ -51,6 +51,20 @@
 深夜まで作業していると、横で静かにあくびをして「無理しないでね」と伝えてくれます。
 
 > 「キャッシュの陽だまりってあったかいね……無理しないで、ひと息つこ？」
+
+---
+
+## Nano（ナノ）
+
+![Nano](../assets/characters/nano_card.jpg)
+
+- **肩書**: Speedrunner
+- **入手方法**: 👉 **[BOOTH で入手する（無料・応援可）](https://hidepon-dev.booth.pm/items/9432629)**
+
+無駄なオーバーヘッドが大嫌いな、ビット・ガーデンのスピード狂。最適化されたコードや爆速のビルドが大好きで、短いワンライナーがキマると誰よりもテンションが上がります。  
+ハキハキと明るく、開発のリズムを軽快にブーストしてくれる相棒です。
+
+> 「無駄はゼロ、速度は無限大！ きみ、次のコマンドも一瞬でいこう！」
 
 ---
 

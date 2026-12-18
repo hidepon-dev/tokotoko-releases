@@ -34,7 +34,7 @@ An ultra-lightweight, autonomous desktop mascot that keeps you company and syncs
 </p>
 
 <p align="center">
-  🐾 <a href="docs/CHARACTERS.md"><b>Character Roster &amp; Availability (Character Gallery)</b></a> <sub>(Last updated: 2026-12-13)</sub>
+  🐾 <a href="docs/CHARACTERS.md"><b>Character Roster &amp; Availability (Character Gallery)</b></a> <sub>(Last updated: 2026-12-18)</sub>
 </p>
 
 ![TokoToko](assets/TokoToko_Toko_Mellow_Nano_1920x1080.png)
@@ -68,7 +68,7 @@ Designed with a **"non-intrusive, silent companion"** philosophy, TokoToko produ
   &nbsp;
   <a href="docs/CHARACTERS.md#mellow"><img src="assets/characters/mellow_icon.png" width="96" alt="Mellow"></a>
   &nbsp;
-  <a href="docs/CHARACTERS.md"><img src="assets/characters/nano_icon.png" width="96" alt="Nano"></a>
+  <a href="docs/CHARACTERS.md#nano"><img src="assets/characters/nano_icon.png" width="96" alt="Nano"></a>
   &nbsp;
   <a href="docs/CHARACTERS.md#zundamon"><img src="assets/characters/zundamon_icon.png" width="96" alt="Zundamon"></a>
 </p>
