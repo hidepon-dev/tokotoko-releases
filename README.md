@@ -2,6 +2,12 @@
 
 # TokoToko 🐾
 
+<p align="center">
+  <a href="https://github.com/hidepon-dev/tokotoko-releases/releases/tag/winter-special-2026">
+    🎄🎍 <b>Christmas &amp; New Year Special (Until Jan 16, 2027): Direct character downloads on GitHub!</b>
+  </a>
+</p>
+
 **From the cyberspace between pixels, straight to your desktop.**  
 An ultra-lightweight, autonomous desktop mascot that keeps you company and syncs with your development tools and AI assistants.
 
@@ -34,7 +40,7 @@ An ultra-lightweight, autonomous desktop mascot that keeps you company and syncs
 </p>
 
 <p align="center">
-  🐾 <a href="docs/CHARACTERS.md"><b>Character Roster &amp; Availability (Character Gallery)</b></a> <sub>(Last updated: 2026-12-18)</sub>
+  🐾 <a href="docs/CHARACTERS.md"><b>Character Roster &amp; Availability (Character Gallery)</b></a> <sub>(Last updated: 2026-12-20)</sub>
 </p>
 
 ![TokoToko](assets/TokoToko_Toko_Mellow_Nano_1920x1080.png)

@@ -2,6 +2,12 @@
 
 # TokoToko (トコトコ) 🐾
 
+<p align="center">
+  <a href="https://github.com/hidepon-dev/tokotoko-releases/releases/tag/winter-special-2026">
+    🎄🎍 <b>クリスマス＆年末年始スペシャル開催中（〜2027/01/16）：GitHub でキャラクター直接配布中！</b>
+  </a>
+</p>
+
 **ピクセルの隙間に広がる電脳空間から、あなたのデスクトップへ。**  
 開発環境やAIアシスタントのステータスに寄り添う、超軽量な自律型デスクトップマスコット。
 
@@ -35,7 +41,7 @@
 
 
 <p align="center">
-  🐾 <a href="docs/CHARACTERS.ja.md"><b>キャラクター一覧・配信状況はこちら（住人図鑑）</b></a> <sub>（最終更新: 2026-12-18）</sub>
+  🐾 <a href="docs/CHARACTERS.ja.md"><b>キャラクター一覧・配信状況はこちら（住人図鑑）</b></a> <sub>（最終更新: 2026-12-20）</sub>
 </p>
 
 ![TokoToko](assets/TokoToko_Toko_Mellow_Nano_1920x1080.png)
