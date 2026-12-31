@@ -41,10 +41,10 @@
 
 
 <p align="center">
-  🐾 <a href="docs/CHARACTERS.ja.md"><b>キャラクター一覧・配信状況はこちら（住人図鑑）</b></a> <sub>（最終更新: 2026-12-20）</sub>
+  🐾 <a href="docs/CHARACTERS.ja.md"><b>キャラクター一覧・配信状況はこちら（住人図鑑）</b></a> <sub>（最終更新: 2027-01-01）</sub>
 </p>
 
-![TokoToko](assets/TokoToko_Toko_Mellow_Nano_1920x1080.png)
+![TokoToko](assets/TokoToko_Toko-kimono-_Mellow_Nano_1920x1080.png)
 
 </div>
 
@@ -72,6 +72,8 @@
 
 <p align="center">
   <a href="docs/CHARACTERS.ja.md#tokoトコ"><img src="assets/characters/toko_icon.png" width="96" alt="Toko"></a>
+  &nbsp;
+  <a href="docs/CHARACTERS.ja.md#toko--kimono-"><img src="assets/characters/toko_kimono_icon.png" width="96" alt="Toko -Kimono-"></a>
   &nbsp;
   <a href="docs/CHARACTERS.ja.md#mellowメロウ"><img src="assets/characters/mellow_icon.png" width="96" alt="Mellow"></a>
   &nbsp;

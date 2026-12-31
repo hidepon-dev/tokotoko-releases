@@ -40,10 +40,10 @@ An ultra-lightweight, autonomous desktop mascot that keeps you company and syncs
 </p>
 
 <p align="center">
-  🐾 <a href="docs/CHARACTERS.md"><b>Character Roster &amp; Availability (Character Gallery)</b></a> <sub>(Last updated: 2026-12-20)</sub>
+  🐾 <a href="docs/CHARACTERS.md"><b>Character Roster &amp; Availability (Character Gallery)</b></a> <sub>(Last updated: 2027-01-01)</sub>
 </p>
 
-![TokoToko](assets/TokoToko_Toko_Mellow_Nano_1920x1080.png)
+![TokoToko](assets/TokoToko_Toko-kimono-_Mellow_Nano_1920x1080.png)
 
 </div>
 
@@ -71,6 +71,8 @@ Designed with a **"non-intrusive, silent companion"** philosophy, TokoToko produ
 
 <p align="center">
   <a href="docs/CHARACTERS.md#toko"><img src="assets/characters/toko_icon.png" width="96" alt="Toko"></a>
+  &nbsp;
+  <a href="docs/CHARACTERS.md#toko--kimono-"><img src="assets/characters/toko_kimono_icon.png" width="96" alt="Toko -Kimono-"></a>
   &nbsp;
   <a href="docs/CHARACTERS.md#mellow"><img src="assets/characters/mellow_icon.png" width="96" alt="Mellow"></a>
   &nbsp;

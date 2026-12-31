@@ -3,11 +3,11 @@
 [English](CHARACTERS.md) | **日本語**
 
 ピクセルの隙間に広がる電脳庭園「ビット・ガーデン」から、あなたのデスクトップへやってくる住人たちの紹介ページです。  
-このページには **配信中のキャラクターと、リリースが決定している住人たち** を掲載しています（最終更新: 2026-12-20）。
+このページには **配信中のキャラクターと、リリースが決定している住人たち** を掲載しています（最終更新: 2027-01-01）。
 
 > 🎄🎍 **クリスマス＆年末年始スペシャル開催中（〜2027/01/16）**  
 > 期間限定で、BOOTH アカウントなしでも **GitHub から直接キャラクター（`.zip`）をダウンロード** できます！  
-> 👉 **[Winter Special 2026 リリースページ](https://github.com/hidepon-dev/tokotoko-releases/releases/tag/winter-special-2026)**（2027/01/01 には「Toko -Kimono-」も追加予定）
+> 👉 **[Winter Special 2026 リリースページ](https://github.com/hidepon-dev/tokotoko-releases/releases/tag/winter-special-2026)**（お正月限定「Toko -Kimono-」も 1/16 まで追加配信中！）
 
 ---
 
@@ -16,10 +16,10 @@
 | | 名前 | 区分 | 肩書 | 配信状況 | 入手方法 |
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | <img src="../assets/characters/toko_icon.png" width="64" alt="Toko"> | [**Toko（トコ）**](#tokoトコ) | 標準搭載 | Navigator | ✅ 配信中（本体収録） | TokoToko 本体に標準搭載 |
+| <img src="../assets/characters/toko_kimono_icon.png" width="64" alt="Toko -Kimono-"> | [**Toko -Kimono-**](#toko--kimono-) | 期間限定 | Festive Navigator | ✅ 配信中（〜1/16 限定・無料・応援可） | [GitHub (〜1/16)](https://github.com/hidepon-dev/tokotoko-releases/releases/download/winter-special-2026/toko_kimono_tokochar.zip) / [BOOTH](https://hidepon-dev.booth.pm/items/9453252) |
 | <img src="../assets/characters/mellow_icon.png" width="64" alt="Mellow"> | [**Mellow（メロウ）**](#mellowメロウ) | オリジナル | Dreamer | ✅ 配信中（無料・応援可） | [GitHub (〜1/16)](https://github.com/hidepon-dev/tokotoko-releases/releases/download/winter-special-2026/mellow_tokochar.zip) / [BOOTH](https://hidepon-dev.booth.pm/items/9214303) |
 | <img src="../assets/characters/nano_icon.png" width="64" alt="Nano"> | [**Nano（ナノ）**](#nanoナノ) | オリジナル | Speedrunner | ✅ 配信中（無料・応援可） | [GitHub (〜1/16)](https://github.com/hidepon-dev/tokotoko-releases/releases/download/winter-special-2026/nano_tokochar.zip) / [BOOTH](https://hidepon-dev.booth.pm/items/9432629) |
 | <img src="../assets/characters/zundamon_icon.png" width="64" alt="ずんだもん"> | [**ずんだもん**](#ずんだもん) | ゲスト | Lost Traveler | ✅ 配信中（無料） | [GitHub (〜1/16)](https://github.com/hidepon-dev/tokotoko-releases/releases/download/winter-special-2026/zundamon_tokochar.zip) / [BOOTH](https://hidepon-dev.booth.pm/items/9102771) |
-| — | **Toko -Kimono-** | 期間限定 | Festive Navigator | 🗓️ 2027/01/01 - 01/16（期間限定） | BOOTH（予定） |
 | — | **Ribbon（リボン）** | オリジナル | Taisho Roman / Kimono | 🗓️ 2027/01/17 配信予定 | BOOTH（予定） |
 
 > ※「無料・応援可」のキャラクターは **0円（無料）でダウンロードできます**。気に入っていただけた場合のみ、BOOTH の BOOST（応援・サポート）機能で応援いただけます。
@@ -41,6 +41,21 @@
 開発者のタイピングを見守ったり、AI アシスタントの思考にそっと寄り添ったりしながら、デスクトップとガーデンを繋いでくれます。
 
 > 「今日もキミのデスクトップをトコトコお散歩中！」
+
+---
+
+## Toko -Kimono-
+
+![Toko -Kimono-](../assets/characters/toko_kimono_card.jpg)
+
+- **肩書**: Festive Navigator
+- **配信期間**: 2027/01/01 〜 2027/01/16（お正月期間限定）
+- **入手方法**: 👉 **[GitHub で直接ダウンロード（〜1/16 限定）](https://github.com/hidepon-dev/tokotoko-releases/releases/download/winter-special-2026/toko_kimono_tokochar.zip)** ／ **[BOOTH で入手する（無料・応援可）](https://hidepon-dev.booth.pm/items/9453252)**
+
+晴れ着と伝統的なかんざしでおめかしした、お正月限定バージョンの Toko！  
+ふわふわの襟巻きと稲妻マーク入りの華やかな赤い振袖をまとって、新年のデスクトップをお祝い気分でトコトコ歩きます。
+
+> 「じゃーん！晴れ着姿のトコだよ！きみ、今年も一緒に楽しく走ろうね！」
 
 ---
 
